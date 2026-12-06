@@ -1,0 +1,51 @@
+/* XML search page (xmlindexer.js, TEITOK action xmlindexer). */
+.tt-xs { max-width: 1100px; }
+.tt-xs-form textarea { width: 100%; box-sizing: border-box; font-family: monospace; font-size: 14px; margin: 6px 0; }
+.tt-xs-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.tt-xs-go { margin-left: auto; padding: 3px 16px; }
+.tt-xs-examples { margin-top: 6px; font-size: 90%; color: #555; }
+.tt-xs-link { background: none; border: none; padding: 0 8px 0 0; color: #0645ad; cursor: pointer; text-decoration: underline; font: inherit; }
+.tt-xs-setinfo { margin: 10px 0; font-size: 90%; color: #444; }
+.tt-xs-setinfo button { margin-left: 4px; }
+.tt-xs-warn, .tt-xs-error { color: #a00; }
+.tt-xs-error { border-left: 3px solid #a00; padding-left: 8px; }
+.tt-xs-coverage { border-left: 3px solid #c80; padding: 2px 8px; margin: 8px 0; background: #fff8e8; }
+.tt-xs-problems summary { cursor: pointer; }
+.tt-xs-problems ul { max-height: 240px; overflow: auto; margin: 4px 0; }
+.tt-xs-pager { display: flex; gap: 10px; align-items: center; margin: 8px 0; }
+.tt-xs-hits { border-collapse: collapse; width: 100%; }
+.tt-xs-hits td { border-top: 1px solid #ddd; padding: 5px 8px; vertical-align: top; }
+.tt-xs-where { white-space: nowrap; width: 1%; }
+.tt-xs-line { color: #777; font-size: 85%; }
+.tt-xs-path { color: #777; font-size: 85%; font-family: monospace; }
+.tt-xs-pathlink { color: #777; text-decoration: none; font-family: monospace; text-align: left; word-break: break-all; }
+.tt-xs-pathlink:hover { text-decoration: underline; }
+.tt-xs-tag { color: #24529c; white-space: pre-wrap; word-break: break-all; }
+.tt-xs-body { display: block; white-space: pre-wrap; word-break: break-all; color: #333; max-height: 7em; overflow: auto; }
+.tt-xs-match code { background: #ffef9e; }
+.tt-xs-go-to { white-space: nowrap; width: 1%; }
+.tt-xs-go-to a { display: block; }
+.tt-xs-table { border-collapse: collapse; }
+.tt-xs-table th, .tt-xs-table td { border-bottom: 1px solid #ddd; padding: 3px 10px; text-align: left; }
+.tt-xs-num { text-align: right !important; }
+.tt-xs-time, .tt-xs-busy { color: #777; font-size: 85%; }
+
+.tt-xs-mode { margin-left: auto; font-size: 90%; }
+.tt-xs-modebtn { margin-left: 4px; }
+.tt-xs-modebtn.tt-xs-on { font-weight: bold; }
+.tt-xs-render { margin-top: 3px; max-height: 14em; overflow: auto; }
+.tt-xs-more { color: #777; }
+/* in text mode the hits sit in #mtxt: the project's text styles apply to the XML, not to this page's own parts */
+.tt-xs-mtxt .tt-xs-where, .tt-xs-mtxt .tt-xs-go-to, .tt-xs-mtxt .tt-xs-path, .tt-xs-mtxt .tt-xs-match { font-size: 13px; line-height: normal; }
+
+.tt-xs-outside { display: inline-block; margin-left: 4px; padding: 0 4px; font-size: 75%; color: #8a4b00; border: 1px solid #e0b070; border-radius: 3px; background: #fff6e8; white-space: nowrap; }
+.tt-xs-where .tt-xs-outside { display: block; margin: 2px 0 0 0; width: max-content; }
+.tt-xs-corpusnote { color: #8a4b00; font-size: 90%; }
+/* the overview (act=setup) */
+.tt-xs h2 { margin-top: 1.4em; }
+.tt-xs-sets td, .tt-xs-sets th { white-space: nowrap; }
+.tt-xs-inv { margin: 10px 0; }
+.tt-xs-inv summary { cursor: pointer; }
+.tt-xs-invtable td:nth-child(2), .tt-xs-invtable td:nth-child(3), .tt-xs-invtable td:nth-child(5), .tt-xs-invtable td:nth-child(6) { text-align: right; }
+.tt-xs-invtable td:nth-child(7) { text-align: center; }
+.tt-xs-note { color: #666; font-size: 90%; }

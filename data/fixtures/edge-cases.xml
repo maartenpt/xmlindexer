@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI>
+<?xml-model href="x.rng"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc><titleStmt><title>Edge cases &amp; more</title></titleStmt></fileDesc></teiHeader>
+<text>
+<!-- a commented-out element: <pb n="x"/> <tok id="w-9">old</tok> -->
+<tei:div xmlns:tei="http://www.tei-c.org/ns/1.0" type="chapter" n="1" xml:id="d1"><head>One</head>
+<pb n="1" facs="p1.jpg"/>
+<s id="s1"><tok id="w-1" lemma="a">A</tok> <tok id='w-2' form="b&gt;c" note="a > b">b</tok></s>
+<p><![CDATA[<pb n="not a page"/>]]> <hi id="h1"><hi rend="b">nested</hi> same</hi><lb/>line<lb
+  n="2"/>broken tag<x/></p>
+<pb n="2" />
+<s id="s2" n="x&amp;y"><tok id="w-3">c</tok></s>
+</tei:div>
+<div type="chapter" n="2" id="d2"><p>before<pb n="3"/>after</p><p>more <pb n="4"/>text</p></div>
+<milestone unit="part" n="II" id="m1"/>
+</text>
+</TEI>

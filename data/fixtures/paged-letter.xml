@@ -1,0 +1,9 @@
+<TEI><teiHeader><fileDesc><titleStmt><title>A letter, paged</title></titleStmt></fileDesc></teiHeader>
+<text><body>
+<div type="letter" n="1" id="L1">
+<opener><dateline>Prague, 3 December</dateline></opener>
+<p id="p1">The first paragraph starts on the first page <pb n="1v" id="pb2"/> and ends on the second.</p>
+<p id="p2">A paragraph with a <note place="margin">margin note that crosses <pb n="2r" id="pb3"/> a page</note> inside.</p>
+<closer>Yours, <pb n="2v" id="pb4"/><signed>M.</signed></closer>
+</div>
+</body></text></TEI>

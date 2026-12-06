@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- self-authored fixture (2026-12-04): text nodes and string values for XPath stage 4, other nodes for stage 5 -->
+<?xml-stylesheet type="text/css" href="text-nodes.css"?>
+<TEI xml:lang="en">
+<teiHeader><title xml:id="t1">Text &amp; nodes &#x2014; a <hi>small</hi> test</title></teiHeader>
+<text>
+<p xml:id="p1">Plain words before<![CDATA[ <cdata> & ]]>after the CDATA<![CDATA[]]>and an empty one.</p>
+<p xml:id="p2" xml:lang="cs-CZ">Jedna<!-- a comment -->dvě<?pi target?>tři &#269;tyři</p>
+<p xml:id="p3">  <w n="1">7</w> <w n="2">12.5</w> <w n="3">x</w> <w n="4"> 3 </w><w/></p>
+<p xml:id="p4">line one
+line twoline three</p>
+<p xml:id="p5"><s xml:lang="de"><w>Ä</w><w>ö</w></s>tail<lb/>after break</p>
+<p xml:id="p6">t1 p2</p>
+<note>see <ref target="#p1">p1</ref>, <ref>p3</ref> and <ref>nothing</ref></note>
+<ex:box xmlns:ex="http://example.org/ex" ex:kind="outer"><ex:in>inner<?ex-pi data here?></ex:in><plain xmlns="http://example.org/default"><deep xmlns="">none<!--deep--></deep></plain></ex:box>
+<num>1e6</num><num>-0.5</num><num>.5</num><num>5.</num><num> 4 </num>
+</text>
+</TEI>
+<!-- after the root -->
+<?done?>

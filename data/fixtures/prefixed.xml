@@ -1,0 +1,1 @@
+<t:doc xmlns:t="urn:example"><t:head><t:title>Prefixed</t:title></t:head><t:body><t:s id="s1"><t:w id="w1">a</t:w><t:w id="w2">b</t:w></t:s><t:pb n="1"/><t:s id="s2"><t:w id="w3">c</t:w></t:s></t:body></t:doc>

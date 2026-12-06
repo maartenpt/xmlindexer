@@ -1,0 +1,17 @@
+# local-only areas (repo conventions)
+dev/
+tests/
+tmp/
+Old/
+git/
+
+# build artefacts
+build/
+build-*/
+*.o
+/xmlindexer
+
+# editors and OS
+.DS_Store
+*.swp
+/bench/

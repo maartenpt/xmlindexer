@@ -1,0 +1,16 @@
+<TEI><teiHeader><fileDesc><titleStmt><title>Sentences three ways</title></titleStmt></fileDesc></teiHeader>
+<text><body>
+<div n="standoff">
+<s id="s1" sameAs="#w-1 #w-2 #w-3"/><s id="s2" sameAs="#w-4 #w-6"/>
+<p id="p1"><tok id="w-1">One</tok> <tok id="w-2">two</tok> <tok id="w-3">three</tok>. <tok id="w-4">Four</tok></p>
+<p id="p2"><tok id="w-5">five</tok> <tok id="w-6">six</tok>.</p>
+</div>
+<div n="milestones">
+<p id="p3"><s id="s3"/><tok id="w-7">Seven</tok> <tok id="w-8">eight</tok>. <s id="s4"/><tok id="w-9">Nine</tok></p>
+<p id="p4"><tok id="w-10">ten</tok>. <s id="s5"/><tok id="w-11">Eleven</tok>.</p>
+</div>
+<div n="units">
+<milestone unit="section" n="A"/><p>Alpha <milestone unit="line" n="1"/>first line <milestone unit="line" n="2"/>second</p>
+<milestone unit="section" n="B"/><p>Beta</p>
+</div>
+</body></text></TEI>
